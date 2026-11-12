@@ -1,35 +1,40 @@
-# Olá, eu sou o Rubens! 👋
+# Hi, I'm Rubens! 👋
 
-Desenvolvedor focado em criar soluções que unem a eficiência da automação com a clareza de interfaces modernas. Transito entre **Python** para análise de dados, scripts de sistema **Linux**, e **Front-End** para construção de experiências de usuário na web.
+Developer focused on building solutions that combine the efficiency of automation with the clarity of modern interfaces. I work across **Python** for data analysis, **Linux** system scripting, and **Front-End** development to create web user experiences.
 
 ---
 
-### 🐍 Python & Automação
-Scripts inteligentes para extração de dados e notificações automáticas: 
+### 🐍 Python & Automation
 
-* [**Crypto Arbitrage Bot**](https://github.com/rubenslpdev/crypto_arbitrage_bot) - Um bot de trading automatizado desenvolvido em Python para operar o par **ETH/BTC** na **Binance** 
-* [**Guardian Sentinel**](https://github.com/rubenslpdev/guardian-sentinel) - Ecossistema de monitoramento inteligente e auto-recuperável projetado para servidores LAMP.
-* [**Market Report**](https://github.com/rubenslpdev/market-report) - Bot que analisa tendências da B3 e Cripto, enviando relatórios via Telegram.
-* [**Weather Telegram Bot**](https://github.com/rubenslpdev/weather-report) - Script que consome APIs nacionais para alertas climáticos diretos no celular.
-* [**Python Lab**](https://github.com/rubenslpdev/python-lab) - Laboratório de estudos e automações diversas para produtividade.
+Smart scripts for data extraction and automated notifications:
 
-### 🐧 System & Shell Script
-Configurações de ambiente e utilitários para Linux:
+* [**Crypto Arbitrage Bot**](https://github.com/rubenslpdev/crypto_arbitrage_bot) - An automated trading bot built in Python to trade the **ETH/BTC** pair on **Binance**.
+* [**Guardian Sentinel**](https://github.com/rubenslpdev/guardian-sentinel) - An intelligent, self-healing monitoring ecosystem designed for LAMP servers.
+* [**Market Report**](https://github.com/rubenslpdev/market-report) - A bot that analyzes B3 and crypto market trends, sending reports via Telegram.
+* [**Weather Telegram Bot**](https://github.com/rubenslpdev/weather-report) - A script that integrates with local weather APIs to deliver weather alerts directly to your phone.
+* [**Python Lab**](https://github.com/rubenslpdev/python-lab) - A playground for learning, experimenting, and developing productivity-focused automation tools.
 
-* [**Dotfiles**](https://github.com/rubenslpdev/dotfiles) - Minhas configurações personalizadas do Debian (Lua/Config).
-* [**Scripts Linux**](https://github.com/rubenslpdev/scripts) - Repositório central de experimentos e automações em Shell Script.
+### 🐧 System & Shell Scripting
+
+Environment configurations and utilities for Linux:
+
+* [**Wacom Pen Scroll**](https://github.com/rubenslpdev/wacom-pen-scroll) - Windows-style scrolling for Wacom pen tablets on Linux.
+* [**Dotfiles**](https://github.com/rubenslpdev/dotfiles) - My personalized Debian configurations (Lua/Config).
+* [**Linux Scripts**](https://github.com/rubenslpdev/scripts) - A central repository for Shell Script experiments and automation.
 
 ### 🎨 Front-End Development
-Projetos onde foco em UI/UX, animações CSS e interatividade com JavaScript:
 
-* [**Bible App**](https://github.com/rubenslpdev/Bible) - Aplicativo de leitura bíblica focado em UX limpa e sem distrações.
-* [**Mostro Hotsite**](https://github.com/rubenslpdev/mostro) - Landing page para o projeto de exchange Cripto P2P.
-* [**Formulário Padrão**](https://github.com/rubenslpdev/formulario-padrao) - Sistema de login com validação completa e floating placeholders via CSS.
-* [**PassGen**](https://github.com/rubenslpdev/passgen) - Gerador de senhas seguras desenvolvido para prática de lógica em JS.
+Projects focused on UI/UX, CSS animations, and JavaScript interactivity:
+
+* [**Bible App**](https://github.com/rubenslpdev/Bible) - A Bible reading application focused on a clean, distraction-free user experience.
+* [**Mostro Hotsite**](https://github.com/rubenslpdev/mostro) - A landing page for a P2P crypto exchange project.
+* [**Standard Form**](https://github.com/rubenslpdev/formulario-padrao) - A login system featuring comprehensive validation and CSS-powered floating placeholders.
+* [**PassGen**](https://github.com/rubenslpdev/passgen) - A secure password generator developed to practice JavaScript logic.
 
 ---
 
 ### 🛠️ Toolbox
+
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
@@ -40,11 +45,13 @@ Projetos onde foco em UI/UX, animações CSS e interatividade com JavaScript:
 ---
 
 ### 📊 My GitHub Stats
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=rubenslpdev&show_icons=true&theme=radical&include_all_commits=true)
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rubenslpdev&show_icons=true&theme=radical&include_all_commits=true)
 
 ---
 
-### 📫 Onde me encontrar
+### 📫 Find Me Online
+
 * **Portfolio:** [rubenslp.com.br](https://www.rubenslp.com.br)
 * **LinkedIn:** [in/rubenslp](https://linkedin.com/in/rubenslp)
 * **GitHub:** [rubenslpdev](https://github.com/rubenslpdev)
