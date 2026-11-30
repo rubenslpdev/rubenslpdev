@@ -26,6 +26,7 @@ Environment configurations and utilities for Linux:
 
 Projects focused on UI/UX, CSS animations, and JavaScript interactivity:
 
+* [**A simple notepad app**](https://github.com/rubenslpdev/note-app) - A minimalist notepad for everyday use.
 * [**Bible App**](https://github.com/rubenslpdev/Bible) - A Bible reading application focused on a clean, distraction-free user experience.
 * [**Mostro Hotsite**](https://github.com/rubenslpdev/mostro) - A landing page for a P2P crypto exchange project.
 * [**Standard Form**](https://github.com/rubenslpdev/formulario-padrao) - A login system featuring comprehensive validation and CSS-powered floating placeholders.
