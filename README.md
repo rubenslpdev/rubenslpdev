@@ -56,12 +56,6 @@ Linux customization, system configuration and shell automation:
 
 ---
 
-### 📊 My GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rubenslpdev&show_icons=true&theme=radical&include_all_commits=true)
-
----
-
 ### 📫 Find Me Online
 
 * **Portfolio:** [rubenslp.com.br](https://www.rubenslp.com.br)
