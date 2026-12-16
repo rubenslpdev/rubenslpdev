@@ -1,8 +1,19 @@
 # Hi, I'm Rubens! 👋
 
-Developer focused on building solutions that combine the efficiency of automation with the clarity of modern interfaces. I work across **Python** for data analysis, **Linux** system scripting, and **Front-End** development to create web user experiences.
+Developer focused on building solutions that combine the efficiency of automation with the clarity of modern interfaces. I work across **Front-End** development to create web user experiences, **Python** for data analysis and **Linux** system scripting.
 
 ---
+
+### 🎨 Front-End Development
+
+Projects focused on UI/UX, micro-interactions and front-end development:
+
+* [**Save Point**](https://github.com/rubenslpdev/savepoint) - Personal video game completion tracker with 16-bit RPG style gamification.
+* [**A simple notepad app**](https://github.com/rubenslpdev/note-app) - A minimalist notepad for everyday use.
+* [**Bible App**](https://github.com/rubenslpdev/Bible) - Bible reading application focused on a clean, distraction-free user experience.
+* [**Mostro Hotsite**](https://github.com/rubenslpdev/mostro) - A landing page for a P2P crypto exchange project.
+* [**Standard Form**](https://github.com/rubenslpdev/formulario-padrao) - Login system featuring comprehensive validation and CSS-powered floating placeholders.
+* [**PassGen**](https://github.com/rubenslpdev/passgen) - A secure password generator developed to practice JavaScript logic.
 
 ### 🐍 Python & Automation
 
@@ -21,17 +32,7 @@ Environment configurations and utilities for Linux:
 * [**Wacom Pen Scroll**](https://github.com/rubenslpdev/wacom-pen-scroll) - Windows-style scrolling for Wacom pen tablets on Linux.
 * [**Dotfiles**](https://github.com/rubenslpdev/dotfiles) - My personalized Debian configurations (Lua/Config).
 * [**Linux Scripts**](https://github.com/rubenslpdev/scripts) - A central repository for Shell Script experiments and automation.
-
-### 🎨 Front-End Development
-
-Projects focused on UI/UX, CSS animations, and JavaScript interactivity:
-
-* [**A simple notepad app**](https://github.com/rubenslpdev/note-app) - A minimalist notepad for everyday use.
-* [**Bible App**](https://github.com/rubenslpdev/Bible) - A Bible reading application focused on a clean, distraction-free user experience.
-* [**Mostro Hotsite**](https://github.com/rubenslpdev/mostro) - A landing page for a P2P crypto exchange project.
-* [**Standard Form**](https://github.com/rubenslpdev/formulario-padrao) - A login system featuring comprehensive validation and CSS-powered floating placeholders.
-* [**PassGen**](https://github.com/rubenslpdev/passgen) - A secure password generator developed to practice JavaScript logic.
-
+  
 ---
 
 ### 🛠️ Toolbox
